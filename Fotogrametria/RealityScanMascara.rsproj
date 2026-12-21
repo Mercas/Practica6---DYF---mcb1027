@@ -1,0 +1,95 @@
+<RealityScan version="2.2.0.119430" sceneRevision="232" sceneId="{E0955E92-FD45-490B-8B56-3E0A9C77B734}">
+    <certificates>
+    </certificates>
+    <coordinates>
+        <projectCoordinates index="-1"/>
+    </coordinates>
+    <source>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175508.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175509.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175507.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175506(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175506.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175505(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175505.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175504.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175458.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175456(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175457.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175456.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175455(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175455.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175454(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175453.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175454.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175450.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175449.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175446.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175445(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175445.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175444(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175444.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175433(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175443(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175443.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175434.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175442(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175441(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175441.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175442.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175440(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175440.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175437(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175439(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175439.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175438(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175438.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175435(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175437.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175436(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175436.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175435.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175434(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\..\CrossDevice\A55 de Marcos\storage\DCIM\Camera\20261221_175433.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+    </source>
+    <reconstructions selectedComponentId="{6EE19A0B-2DAC-4BB7-BF63-1600EC7ACE7A}">
+        <component name="Component 0" id="{6EE19A0B-2DAC-4BB7-BF63-1600EC7ACE7A}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="RealityScanMascara\sfm0.dat" selectedModel="11" sfmVisible="0"> 
+            <colorNormalization name="colorNormalization" fileName="RealityScanMascara\colorNormalization0.dat" />
+            <metadata fileName="RealityScanMascara\metadata0.dat"/>
+            <model name="Model 4" fileName="RealityScanMascara\model0.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 5" fileName="RealityScanMascara\model1.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="3" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 6" fileName="RealityScanMascara\model2.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 7" fileName="RealityScanMascara\model3.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="3" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 8" fileName="RealityScanMascara\model4.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="3" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 9" fileName="RealityScanMascara\model5.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 10" fileName="RealityScanMascara\model6.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="3" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 11" fileName="RealityScanMascara\model7.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 12" fileName="RealityScanMascara\model8.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 13" fileName="RealityScanMascara\model9.dat" unwrappedArea="7.9586635042830494e+02" unwrappLargeTriRemThr="400.000000" minimalTexelSize="9.1892499476671219e-03" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="3.7652789640433185e-02" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="3" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 1" fileName="RealityScanMascara\model10.dat" unwrappedArea="7.8820739039662294e+02" unwrappLargeTriRemThr="400.000000" minimalTexelSize="9.1892499476671219e-03" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="4.2117063946424066e-01" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="0" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 2" fileName="RealityScanMascara\model11.dat" unwrappedArea="7.8820739039662294e+02" unwrappLargeTriRemThr="400.000000" minimalTexelSize="9.1892499476671219e-03" texturesUtilization="5.0611549615859985e-01" texelSize="4.8798657953739166e-03" chartsGutterSize="1" averageEdgeLength="4.2117063946424066e-01" coloringStyle="11" texturingStyle="9" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="0" unwrappingMethod ="0" unwrapModifiers ="1" unwrapName="B3A90547-31F7-4441-AECA-7D733A06CCB0e0508f5d8e3c820052a93008f87d9e0e" cleanMark="2" selectedTxLayerGuid="{6705B3B6-892B-4713-9B19-B6C040DF7852}" depthMapsLibVersion="0"  >
+                <textures>
+                    <textureLayer texturingStyle="2" inputLayer="1" computationTime="62" id="{6705B3B6-892B-4713-9B19-B6C040DF7852}" />
+                    <textureLayer texturingStyle="4" computationTime="0" id="{110A336C-9B7B-4C81-9D3D-8E69ADA8B845}" />
+                    <textureLayer texturingStyle="9" computationTime="55" sourceModel="{C332E623-3A23-4ECD-980B-D61C536D77A2}" id="{3620D28E-3F4B-4D70-996B-C067C0D78221}" />
+                    <textureLayer texturingStyle="9" computationTime="55" sourceModel="{C332E623-3A23-4ECD-980B-D61C536D77A2}" id="{F6D60B84-EFCE-471A-AB62-523BE6ED8C93}" />
+                </textures>
+            </model>
+        </component>
+    </reconstructions>
+    <entities name="entities" fileName="RealityScanMascara\entities1.dat"/>
+    <animation fileName="RealityScanMascara\animation1.dat"/>
+    <controlpoints fileName="RealityScanMascara\controlpoints1.dat"/>
+    <appConfig fileName="RealityScanMascara\appConfig1.dat" />
+</RealityScan>
